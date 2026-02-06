@@ -90,7 +90,7 @@ async function startTyping() {
     // Auto move to final page after 4 seconds
     setTimeout(() => {
         show("finalStep");
-    }, 4000);
+    }, 5000);
 }
 
 /* ===============================
