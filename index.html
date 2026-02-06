@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rose Day Surprise 🌹</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+    <nav class="navbar">
+        
+        <button id="musicBtn">🎵 Play Song</button>
+    </nav>
+
+    <!-- STEP 1 -->
+    <section id="step1" class="step">
+        <h1>I HAVE SOMETHING FOR YOU 💌</h1>
+        <p class="sub-text">Not something you can hold… but something you’ll feel.</p>
+        <h2>Wanna see? 🥺</h2>
+
+        <div class="btn-group">
+            <button id="yesBtn">YES 💖</button>
+            <button id="noBtn">NO 😏</button>
+        </div>
+
+        <img src="assets/img1.jpeg.jpeg" class="cute-img">
+    </section>
+
+    <!-- STEP NO -->
+    <section id="step-no" class="step hidden">
+        <img src="assets/WhatsApp Image 2026-02-06 at 9.56.06 PM (1).jpeg" class="cute-img">
+        <h2>How dare you say no to me? 😾</h2>
+        <button onclick="resetPage()">Try Again 💕</button>
+    </section>
+
+    <!-- STEP 2 -->
+    <section id="step2" class="step hidden">
+        <h2>⚠️ Warning ⚠️</h2>
+        <p>This package may cause extreme happiness and butterflies 🦋</p>
+        <button id="proceedBtn">I’m Ready 💝</button>
+    </section>
+
+    <!-- STEP 3 -->
+    <section id="step3" class="step hidden">
+        <h1>Happy Rose Day My Love 🌹</h1>
+        <img src="assets/WhatsApp Image 2026-02-06 at 9.56.05 PM.jpeg" class="rose-img">
+        <button id="finalBtn">Open The Gift 🎁</button>
+    </section>
+
+    <!-- STEP 4 LETTER -->
+    <section id="finalContent" class="step hidden">
+
+        <div class="intro-text">
+            I've been wanting to say this for a while now.
+            I kept thinking maybe there will be a better moment,
+            a better day, better words.
+            But the truth is, there's no perfect way to say it
+            so I'll just say it honestly.
+        </div>
+
+        <div class="letter-row">
+            <img src="assets\img1.jpeg.jpeg">
+            <div class="letter-text">
+                <p id="type1"></p>
+            </div>
+        </div>
+
+        <div class="letter-row">
+            <img src="assets\WhatsApp Image 2026-02-06 at 9.56.05 PM (1).jpeg">
+            <div class="letter-text">
+                <p id="type2"></p>
+            </div>
+        </div>
+            <p id="type3" class="closing"></p>
+    </section>
+
+    <!-- STEP 5 FINAL PAGE -->
+    <section id="finalStep" class="step hidden">
+
+        <div class="ultimate">
+            <h1 class="pulse">
+                💖 Meri maya payri jathhhuuuuu 💖
+            </h1>
+
+            <h2>🌹 Happy Rose Day 🌹</h2>
+
+            <p class="miss">
+                ❤️ I miss you a lot LOML ❤️
+            </p>
+
+            <img src="assets\Kisses Love GIF.gif" class="gif">
+
+            <button onclick="resetPage()">Start Again 💕</button>
+        </div>
+
+    </section>
+
+</main>
+
+<audio id="bgMusic" loop>
+    <source src="assets\song.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
